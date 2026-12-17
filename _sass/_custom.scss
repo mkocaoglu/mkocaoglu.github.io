@@ -47,3 +47,7 @@
 .pub-content {
   flex: 1;
 }
+
+.ref-a { display: none; }
+
+.ref-b::after { content: "F27-R4"; }
