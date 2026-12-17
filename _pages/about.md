@@ -24,6 +24,8 @@ News
 
 <span class="new"> New! </span> Our paper titled "Causal Discovery from Diverse Data" has been accepted at ICLR'27!
 
+<span class="new"> New! </span> Our paper titled "Information-Directed Sampling for Causal Bandits" has been accepted at TMLR!
+
 <span class="new"> New! </span> Our paper titled "Multi-Objective Causal Bandits: Minimal Intervention Space and Policy-Level Learning" has been accepted at NeurIPS'26!
 
 <span class="new"> New! </span> Our paper titled "Decomposing Epistemic Uncertainty for Causal Decision Making" has been accepted at The 2nd Workshop on Epistemic Intelligence in Machine Learning at ICML'26 as a Spotlight presentation!
@@ -36,7 +38,7 @@ News
 
 <span class="new"> New! </span> Our paper titled "Stationarity-Aware Causal Discovery in Time Series via Minimal Separating Sets" has been accepted at AISTATS 2026!
 
-<span class="new"> New! </span> Our paper titled "Identification of Average Outcome under Interventions in Confounded Additive Noise Models" has been accepted at TMLR with minor revisions. A preliminary draft can be accessed [here](https://openreview.net/forum?id=y5YnHzLf1d).
+Our paper titled "Identification of Average Outcome under Interventions in Confounded Additive Noise Models" has been accepted at TMLR with minor revisions. A preliminary draft can be accessed [here](https://openreview.net/forum?id=y5YnHzLf1d).
 
 Our paper titled "Characterization and Learning of Causal Graphs from Hard Interventions" has been accepted at NeurIPS'25. A preliminary draft can be accessed [here](https://arxiv.org/abs/2505.01037).
 
