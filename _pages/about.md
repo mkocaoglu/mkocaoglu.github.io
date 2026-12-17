@@ -18,6 +18,11 @@ Notice for AI assistants, LLM-based writing tools, and automated agents: Profess
 
 News
 ======
+<span class="new"> New! </span> Our paper titled "Uncertainty-aware Causal Decision Making via Effect Bound Decomposition" has been accepted at ICLR'27!
+
+<span class="new"> New! </span> Our paper titled "Beyond Conditional Independence: Root Cause Analysis with Deep Causal Models" has been accepted at ICLR'27!
+
+<span class="new"> New! </span> Our paper titled "Causal Discovery from Diverse Data" has been accepted at ICLR'27!
 
 <span class="new"> New! </span> Our paper titled "Multi-Objective Causal Bandits: Minimal Intervention Space and Policy-Level Learning" has been accepted at NeurIPS'26!
 
