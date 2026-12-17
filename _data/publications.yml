@@ -1,3 +1,87 @@
+- title: "Uncertainty-aware Causal Decision Making via Effect Bound Decomposition"
+  authors:
+    - "M. M. Rahman"
+    - "Z. Jiang"
+    - "H. Hasson"
+    - "M. Kocaoglu"
+  year: 2027
+  month: "April"
+  venue: "Proc. of ICLR’27"
+  paper_type: 'ML'
+  location: 'San Francisco, CA, USA'
+  pdf: 'https://arxiv.org/abs/2601.22736'
+  code: 'https://github.com/Musfiqshohan/UA-DCM'
+  keywords: 
+    - "causal decision making"
+    - "causal effect bounds"
+    - "uncertainty"
+
+- title: "Beyond Conditional Independence: Root Cause Analysis with Deep Causal Models"
+  authors:
+    - "M. M. Rahman"
+    - "K. Lee"
+    - "Z. Jiang"
+    - "P. Jonnalagedda"
+    - "R. Guo"
+    - "M. Kocaoglu"
+  year: 2027
+  month: "April"
+  venue: "Proc. of ICLR’27"
+  paper_type: 'ML'
+  location: 'San Francisco, CA, USA'
+  pdf: 'https://arxiv.org/abs/2609.36771'
+  #code: ''
+  keywords: 
+    - "RCA"
+    - "root cause analysis"
+    - "deep causal models"
+
+- title: "Causal Discovery from Diverse Data"
+  authors:
+    - "Z. Zhou"
+    - "M. Kocaoglu"
+  year: 2027
+  month: "April"
+  venue: "Proc. of ICLR’27"
+  paper_type: 'ML'
+  location: 'San Francisco, CA, USA'
+  #pdf: 'https://openreview.net/forum?id=8YSUYtQHu7'
+  #code: ''
+  keywords: 
+    - "causal discovery"
+
+- title: "Multi-Objective Causal Bandits: Minimal Intervention Space and Policy-Level Learning"
+  authors:
+    - "M. Q. Elahi"
+    - "M. Ghasemi"
+    - "M. Kocaoglu"
+  year: 2026
+  month: "December"
+  venue: "Proc. of NeurIPS’26"
+  paper_type: 'ML'
+  location: 'Atlanta, GA, USA'
+  pdf: 'https://openreview.net/forum?id=kKN0pnu3u0'
+  #code: ''
+  keywords: 
+    - "causal bandits"
+    - "multi-objective bandits"
+
+- title: "Information-Directed Sampling for Causal Bandits"
+  authors:
+    - "M. Q. Elahi"
+    - "M. Kocaoglu"
+    - "M. Ghasemi"
+  year: 2026
+  #month: ""
+  venue: "Proc. of TMLR"
+  paper_type: 'ML'
+  #location: ''
+  pdf: 'https://openreview.net/forum?id=HCJMKOxGjW'
+  #code: ''
+  keywords: 
+    - "causal bandits"
+    - "information-directed sampling"
+
 - title: "Root Cause Analysis of Failures in Microservices via Bayesian Root Cause Discovery"
   authors:
     - "K. Lee"
@@ -8,8 +92,8 @@
   venue: "Proc. of ICML’26 (Spotlight)"
   paper_type: 'ML'
   location: 'Seoul, South Korea'
-  #pdf: 'https://proceedings.mlr.press/v235/rahman24a.html'
-  #code: 'https://github.com/CausalML-Lab/Modular-DCM'
+  pdf: 'https://openreview.net/forum?id=EOSV5tlpqg'
+  #code: ''
   keywords: 
     - "RCA"
     - "Bayesian"
@@ -23,8 +107,8 @@
   venue: "Proc. of ICML’26"
   paper_type: 'ML'
   location: 'Seoul, South Korea'
-  #pdf: 'https://proceedings.mlr.press/v235/rahman24a.html'
-  #code: 'https://github.com/CausalML-Lab/Modular-DCM'
+  pdf: 'https://openreview.net/forum?id=dVfJSLGTYm'
+  #code: ''
   keywords: 
     - "causal discovery"
 
@@ -40,32 +124,14 @@
   month: "May"
   venue: "Proc. of AISTATS 2026"
   paper_type: 'ML'
-  #location: 'San Diego, USA'
-  pdf: TBA #'https://openreview.net/forum?id=RfSvAom7sS'
-  code: TBA #'https://github.com/CausalML-Lab/Bayesian_SampleEfficient_Discovery'
+  location: 'Tangier, Morocco'
+  pdf: 'https://openreview.net/forum?id=UimZ4w1Gdf'
+  #code: ''
   keywords: 
     - "causal discovery"
     - "time series"
     - "stationary"
     
-- title: "Identification of Average Outcome under Interventions in Confounded Additive Noise Models"
-  authors:
-    - "M. Q. Elahi"
-    - "M. Ghasemi"
-    - "M. Kocaoglu"
-  year: 2025
-  month: "October"
-  venue: "Proc. of TMLR"
-  paper_type: 'ML'
-  #location: 'San Diego, USA'
-  pdf: TBA #'https://openreview.net/forum?id=RfSvAom7sS'
-  code: TBA #'https://github.com/CausalML-Lab/Bayesian_SampleEfficient_Discovery'
-  keywords: 
-    - "causal discovery"
-    - "hard interventions"
-    - "latent confounders"
-    - "causal inference"
-
 - title: "Characterization and Learning of Causal Graphs from Hard Interventions"
   authors:
     - "Z. Zhou"
@@ -76,8 +142,8 @@
   venue: "Proc. of NeurIPS’25"
   paper_type: 'ML'
   location: 'San Diego, USA'
-  pdf: TBA #'https://openreview.net/forum?id=RfSvAom7sS'
-  code: TBA #'https://github.com/CausalML-Lab/Bayesian_SampleEfficient_Discovery'
+  pdf: 'https://arxiv.org/abs/2505.01037'
+  #code: ''
   keywords: 
     - "causal discovery"
     - "hard interventions"
@@ -98,12 +164,30 @@
   venue: "Proc. of NeurIPS’25"
   paper_type: 'ML'
   location: 'San Diego, USA'
-  pdf: https://arxiv.org/abs/2510.22031
-  code: TBA #'https://github.com/CausalML-Lab/Bayesian_SampleEfficient_Discovery'
+  pdf: 'https://arxiv.org/abs/2510.22031'
+  #code: ''
   keywords: 
     - "causal discovery"
     - "differentiable causal discovery"
     - "kPC"
+
+- title: "Identification of Average Outcome under Interventions in Confounded Additive Noise Models"
+  authors:
+    - "M. Q. Elahi"
+    - "M. Ghasemi"
+    - "M. Kocaoglu"
+  year: 2025
+  month: "October"
+  venue: "Proc. of TMLR"
+  paper_type: 'ML'
+  #location: ''
+  pdf: 'https://openreview.net/forum?id=y5YnHzLf1d'
+  #code: ''
+  keywords: 
+    - "causal discovery"
+    - "hard interventions"
+    - "latent confounders"
+    - "causal inference"
 
 - title: "FeDCM: Federated Learning of Deep Causal Generative Models"
   authors:
@@ -114,7 +198,7 @@
   venue: "Proc. of UAI’25"
   paper_type: 'ML'
   location: 'Rio de Janeiro, Brazil'
-  #pdf: 'TBA'
+  pdf: 'https://openreview.net/forum?id=I9KspWmmt3'
   #code: ''
   keywords: 
     - "federated learning"
@@ -134,7 +218,7 @@
   venue: "Proc. of UAI’25"
   paper_type: 'ML'
   location: 'Rio de Janeiro, Brazil'
-  #pdf: 'TBA'
+  pdf: 'https://openreview.net/forum?id=5HeODZrG9E'
   code: 'https://github.com/azamikram/rcg'
   keywords: 
     - "Root-cause analysis"
@@ -151,7 +235,7 @@
   venue: "Proc. of UAI’25"
   paper_type: 'ML'
   location: 'Rio de Janeiro, Brazil'
-  #pdf: ''
+  pdf: 'https://openreview.net/forum?id=hYgDLyudos'
   #code: ''
   keywords: 
     - "causal discovery"
@@ -478,7 +562,7 @@
   month: "July"
   venue: "Proc. of ICML'22"
   paper_type: 'ML'
-  location: ''
+  location: 'Baltimore, MD, USA'
   pdf: 'https://proceedings.mlr.press/v162/compton22a.html'
   #code: ''
   keywords: 
@@ -548,8 +632,8 @@
   authors:
     - "S. Compton"
     - "M. Kocaoglu"
-    - "Kristjan Greenewald"
-    - "Dmitriy Katz"
+    - "K. Greenewald"
+    - "D. Katz"
   year: 2020
   month: "December"
   venue: "Proc. of NeurIPS’20"
@@ -662,8 +746,8 @@
 
 - title: "Experimental Design for Learning Causal Graphs with Latent Variables"
   authors:
-    - "M. Kocaoglu"
-    - "K. Shanmugam"
+    - "M. Kocaoglu*"
+    - "K. Shanmugam*"
     - "E. Bareinboim"
   year: 2017
   month: "December"
@@ -705,7 +789,7 @@
   venue: "Proc. of ISIT'17"
   paper_type: 'ML'
   location: 'Aachen, Germany'
-  pdf: ''
+  #pdf: ''
   #code: ''
   keywords: 
     - "entropic causality"
@@ -768,8 +852,8 @@
 
 - title: "Learning Causal Graphs with Small Interventions"
   authors:
-    - "K. Shanmugam"
-    - "M. Kocaoglu"
+    - "K. Shanmugam*"
+    - "M. Kocaoglu*"
     - "A. G. Dimakis"
     - "S. Vishwanath"
   year: 2015
@@ -956,7 +1040,7 @@
   venue: "DISCML'17 Workshop in NIPS'17"
   paper_type: 'ML-Workshop'
   location: ''
-  pdf: ''
+  #pdf: ''
   #code: ''
   keywords: 
     - "submodularity"
@@ -968,7 +1052,6 @@
     - "M. Kocaoglu"
     - "A. G. Dimakis"
     - "S. Vishwanath"
-    - "M. Kocaoglu"
   year: 2016
   month: "December"
   venue: "NIPS'16 Workshop: What If? Inference and Learning of Hypothetical and Counterfactual Interventions in Complex Systems"
@@ -986,8 +1069,6 @@
   authors:
     - "M. Kocaoglu"
     - "O. B. Akan"
-    - ""
-    - ""
   year: 2015
   #month: ""
   venue: "IEEE Systems Journal, Special Issue on Green Communications, Computing and Systems"
